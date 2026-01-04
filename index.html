@@ -7,8 +7,123 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <nav>
+        <div class="logo">👨🏼‍💻</div>
+        <div class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </div>
+        <a href="contact" class="contact-btn">Contact</a>
+    </nav>
 
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <p class="welcome text">Welcome To My Kingdom🎆</p>
+            <h1>
+                Hello I'm <span>Joel Bruno</span>
+                 </h1>
+                 <div class="title-highlight">WEB Developer</div>
+                 <p class="hero-description">
+                    I am a passionate web developer with expertise in creating dynamic and responsive websites. My goal is to build user-friendly digital experiences that leave a lasting impression.
+                    I transform ideas into reality through code, ensuring every project is both functional and visually appealing.
+                 </p>
+                 <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#about" class="btn btn-secondary">About Me</a>
+                    <a href="#google drive">Download CV</a>
+                 </div>
+                 <div class="social-links">
+                    <a href="#" class="social-icon">💻</a>
+                    <a href="#" class="social-icon">🔗</a>
+                    <a href="#" class="social-icon">📧</a>
+                    <a href="#" class="social-icon">🌐</a>
+                 </div>
+        </div>
+        <div class="hero-image">
+            <div class="profile-card">
+                <div class="floating-element"></div>
+                <div class="floating-element"></div>
+                <div class="floating-element"></div>
+                <div class="profile-placeholder">👨‍💻</div>
+
+            </div>
+        </div>
+    </section>
+    <div class="scroll-indicator">⬇️</div>
+
+    <section class="about-section" id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <p>
+                I am Joel Bruno, a dedicated web developer with a passion for crafting engaging and efficient digital experiences. With a strong foundation in both front-end and back-end technologies, I specialize in building responsive websites that are not only visually appealing but also highly functional. My journey in web development is driven by a desire to turn innovative ideas into reality, ensuring that every project I undertake meets the highest standards of quality and user experience.
+            </p>
+        </div>
+</section>
+<section class="skills-section" id="skills">
+<h2>Skills & Technologies</h2>
+<div class="skill-content">
+    <div class="skill-card">
+        <div class="skill-icon">🌀</div>
+        <h3>Front-End</h3>
+       </div>
+        <div class="skill-card">
+        <div class="skill-icon">⚡</div>
+        <h3>Express.js</h3>
+</div>
+ <div class="skill-card">
+        <div class="skill-icon">⚛️</div>
+        <h3>React</h3>
+</div>
+ <div class="skill-card">
+        <div class="skill-icon">📗</div>
+        <h3>Node.js</h3>
+</div>
+ <div class="skill-card">
+        <div class="skill-icon">🎨</div>
+        <h3>HTML/CSS/JS</h3>
+</div>
+</section>
+
+<section class="projects-section" id="projects">
+<h2>My Projects</h2>
+<div class="projects-container">
+     <div class="project-card">
+        <h3>E-Commerce Platform</h3>
+        <p class="project-desc">
+            Developed a full-featured e-commerce platform with user authentication, product management, and payment integration using React and Node.js.
+        </p>
+        <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">Git/Github</span>
+        </div>
+     </div>
+     <div class="projects-container">
+     <div class="project-card">
+        <h3>Social Media Dashboard</h3>
+        <p class="project-desc">
+            Analytics dashboard for social media platforms, providing insights and visualizations using React and D3.js.
+        </p>
+        <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">Git/Github</span>
+        </div>
+     </div>
+</div>
+</section>
+<section class="contact-section" id="contact">
+   <h2>Contact Me</h2>
+    <form class="contact-form" id="contactForm">
+     <input type="text" placeholder="Your Name" required>
+     <input type="email" placeholder="Your Email" required>
+     <textarea placeholder="Your Message" required></textarea>
+     <button type="submit" class="btn btn-primary">Send Message</button></form>
+</section>
 
 <script src="script.js"></script>
 </body>
